@@ -1,0 +1,1000 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ACER\\source\\repos\\Assignment1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D888616A-4500-46FE-ADAA-CCA57849A41C}|FunewsManagement\\FunewsManagement.csproj|c:\\users\\acer\\source\\repos\\assignment1\\funewsmanagement\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D888616A-4500-46FE-ADAA-CCA57849A41C}|FunewsManagement\\FunewsManagement.csproj|solutionrelative:funewsmanagement\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D888616A-4500-46FE-ADAA-CCA57849A41C}|FunewsManagement\\FunewsManagement.csproj|c:\\users\\acer\\source\\repos\\assignment1\\funewsmanagement\\views\\history\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D888616A-4500-46FE-ADAA-CCA57849A41C}|FunewsManagement\\FunewsManagement.csproj|solutionrelative:funewsmanagement\\views\\history\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D888616A-4500-46FE-ADAA-CCA57849A41C}|FunewsManagement\\FunewsManagement.csproj|c:\\users\\acer\\source\\repos\\assignment1\\funewsmanagement\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D888616A-4500-46FE-ADAA-CCA57849A41C}|FunewsManagement\\FunewsManagement.csproj|solutionrelative:funewsmanagement\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D888616A-4500-46FE-ADAA-CCA57849A41C}|FunewsManagement\\FunewsManagement.csproj|c:\\users\\acer\\source\\repos\\assignment1\\funewsmanagement\\controllers\\historycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D888616A-4500-46FE-ADAA-CCA57849A41C}|FunewsManagement\\FunewsManagement.csproj|solutionrelative:funewsmanagement\\controllers\\historycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D888616A-4500-46FE-ADAA-CCA57849A41C}|FunewsManagement\\FunewsManagement.csproj|c:\\users\\acer\\source\\repos\\assignment1\\funewsmanagement\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D888616A-4500-46FE-ADAA-CCA57849A41C}|FunewsManagement\\FunewsManagement.csproj|solutionrelative:funewsmanagement\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D888616A-4500-46FE-ADAA-CCA57849A41C}|FunewsManagement\\FunewsManagement.csproj|c:\\users\\acer\\source\\repos\\assignment1\\funewsmanagement\\controllers\\newscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D888616A-4500-46FE-ADAA-CCA57849A41C}|FunewsManagement\\FunewsManagement.csproj|solutionrelative:funewsmanagement\\controllers\\newscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D888616A-4500-46FE-ADAA-CCA57849A41C}|FunewsManagement\\FunewsManagement.csproj|c:\\users\\acer\\source\\repos\\assignment1\\funewsmanagement\\controllers\\logincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D888616A-4500-46FE-ADAA-CCA57849A41C}|FunewsManagement\\FunewsManagement.csproj|solutionrelative:funewsmanagement\\controllers\\logincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D888616A-4500-46FE-ADAA-CCA57849A41C}|FunewsManagement\\FunewsManagement.csproj|c:\\users\\acer\\source\\repos\\assignment1\\funewsmanagement\\controllers\\profilecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D888616A-4500-46FE-ADAA-CCA57849A41C}|FunewsManagement\\FunewsManagement.csproj|solutionrelative:funewsmanagement\\controllers\\profilecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D888616A-4500-46FE-ADAA-CCA57849A41C}|FunewsManagement\\FunewsManagement.csproj|c:\\users\\acer\\source\\repos\\assignment1\\funewsmanagement\\views\\login\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D888616A-4500-46FE-ADAA-CCA57849A41C}|FunewsManagement\\FunewsManagement.csproj|solutionrelative:funewsmanagement\\views\\login\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D888616A-4500-46FE-ADAA-CCA57849A41C}|FunewsManagement\\FunewsManagement.csproj|c:\\users\\acer\\source\\repos\\assignment1\\funewsmanagement\\views\\category\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D888616A-4500-46FE-ADAA-CCA57849A41C}|FunewsManagement\\FunewsManagement.csproj|solutionrelative:funewsmanagement\\views\\category\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D888616A-4500-46FE-ADAA-CCA57849A41C}|FunewsManagement\\FunewsManagement.csproj|c:\\users\\acer\\source\\repos\\assignment1\\funewsmanagement\\views\\account\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D888616A-4500-46FE-ADAA-CCA57849A41C}|FunewsManagement\\FunewsManagement.csproj|solutionrelative:funewsmanagement\\views\\account\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D888616A-4500-46FE-ADAA-CCA57849A41C}|FunewsManagement\\FunewsManagement.csproj|c:\\users\\acer\\source\\repos\\assignment1\\funewsmanagement\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D888616A-4500-46FE-ADAA-CCA57849A41C}|FunewsManagement\\FunewsManagement.csproj|solutionrelative:funewsmanagement\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D888616A-4500-46FE-ADAA-CCA57849A41C}|FunewsManagement\\FunewsManagement.csproj|c:\\users\\acer\\source\\repos\\assignment1\\funewsmanagement\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D888616A-4500-46FE-ADAA-CCA57849A41C}|FunewsManagement\\FunewsManagement.csproj|solutionrelative:funewsmanagement\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D888616A-4500-46FE-ADAA-CCA57849A41C}|FunewsManagement\\FunewsManagement.csproj|c:\\users\\acer\\source\\repos\\assignment1\\funewsmanagement\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{D888616A-4500-46FE-ADAA-CCA57849A41C}|FunewsManagement\\FunewsManagement.csproj|solutionrelative:funewsmanagement\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D888616A-4500-46FE-ADAA-CCA57849A41C}|FunewsManagement\\FunewsManagement.csproj|c:\\users\\acer\\source\\repos\\assignment1\\funewsmanagement\\views\\news\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D888616A-4500-46FE-ADAA-CCA57849A41C}|FunewsManagement\\FunewsManagement.csproj|solutionrelative:funewsmanagement\\views\\news\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D888616A-4500-46FE-ADAA-CCA57849A41C}|FunewsManagement\\FunewsManagement.csproj|c:\\users\\acer\\source\\repos\\assignment1\\funewsmanagement\\views\\category\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D888616A-4500-46FE-ADAA-CCA57849A41C}|FunewsManagement\\FunewsManagement.csproj|solutionrelative:funewsmanagement\\views\\category\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D888616A-4500-46FE-ADAA-CCA57849A41C}|FunewsManagement\\FunewsManagement.csproj|c:\\users\\acer\\source\\repos\\assignment1\\funewsmanagement\\controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D888616A-4500-46FE-ADAA-CCA57849A41C}|FunewsManagement\\FunewsManagement.csproj|solutionrelative:funewsmanagement\\controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A66484EC-3B88-4325-877C-415BDB8AE731}|DataAccessLayer\\DataAccessLayer.csproj|c:\\users\\acer\\source\\repos\\assignment1\\dataaccesslayer\\newsarticledao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A66484EC-3B88-4325-877C-415BDB8AE731}|DataAccessLayer\\DataAccessLayer.csproj|solutionrelative:dataaccesslayer\\newsarticledao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A66484EC-3B88-4325-877C-415BDB8AE731}|DataAccessLayer\\DataAccessLayer.csproj|c:\\users\\acer\\source\\repos\\assignment1\\dataaccesslayer\\systemaccountdao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A66484EC-3B88-4325-877C-415BDB8AE731}|DataAccessLayer\\DataAccessLayer.csproj|solutionrelative:dataaccesslayer\\systemaccountdao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A66484EC-3B88-4325-877C-415BDB8AE731}|DataAccessLayer\\DataAccessLayer.csproj|c:\\users\\acer\\source\\repos\\assignment1\\dataaccesslayer\\categorydao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A66484EC-3B88-4325-877C-415BDB8AE731}|DataAccessLayer\\DataAccessLayer.csproj|solutionrelative:dataaccesslayer\\categorydao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D888616A-4500-46FE-ADAA-CCA57849A41C}|FunewsManagement\\FunewsManagement.csproj|c:\\users\\acer\\source\\repos\\assignment1\\funewsmanagement\\views\\account\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D888616A-4500-46FE-ADAA-CCA57849A41C}|FunewsManagement\\FunewsManagement.csproj|solutionrelative:funewsmanagement\\views\\account\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D888616A-4500-46FE-ADAA-CCA57849A41C}|FunewsManagement\\FunewsManagement.csproj|c:\\users\\acer\\source\\repos\\assignment1\\funewsmanagement\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D888616A-4500-46FE-ADAA-CCA57849A41C}|FunewsManagement\\FunewsManagement.csproj|solutionrelative:funewsmanagement\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D888616A-4500-46FE-ADAA-CCA57849A41C}|FunewsManagement\\FunewsManagement.csproj|c:\\users\\acer\\source\\repos\\assignment1\\funewsmanagement\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D888616A-4500-46FE-ADAA-CCA57849A41C}|FunewsManagement\\FunewsManagement.csproj|solutionrelative:funewsmanagement\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D888616A-4500-46FE-ADAA-CCA57849A41C}|FunewsManagement\\FunewsManagement.csproj|c:\\users\\acer\\source\\repos\\assignment1\\funewsmanagement\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D888616A-4500-46FE-ADAA-CCA57849A41C}|FunewsManagement\\FunewsManagement.csproj|solutionrelative:funewsmanagement\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D888616A-4500-46FE-ADAA-CCA57849A41C}|FunewsManagement\\FunewsManagement.csproj|c:\\users\\acer\\source\\repos\\assignment1\\funewsmanagement\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{D888616A-4500-46FE-ADAA-CCA57849A41C}|FunewsManagement\\FunewsManagement.csproj|solutionrelative:funewsmanagement\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D888616A-4500-46FE-ADAA-CCA57849A41C}|FunewsManagement\\FunewsManagement.csproj|c:\\users\\acer\\source\\repos\\assignment1\\funewsmanagement\\views\\news\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D888616A-4500-46FE-ADAA-CCA57849A41C}|FunewsManagement\\FunewsManagement.csproj|solutionrelative:funewsmanagement\\views\\news\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D888616A-4500-46FE-ADAA-CCA57849A41C}|FunewsManagement\\FunewsManagement.csproj|c:\\users\\acer\\source\\repos\\assignment1\\funewsmanagement\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D888616A-4500-46FE-ADAA-CCA57849A41C}|FunewsManagement\\FunewsManagement.csproj|solutionrelative:funewsmanagement\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D888616A-4500-46FE-ADAA-CCA57849A41C}|FunewsManagement\\FunewsManagement.csproj|c:\\users\\acer\\source\\repos\\assignment1\\funewsmanagement\\views\\category\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D888616A-4500-46FE-ADAA-CCA57849A41C}|FunewsManagement\\FunewsManagement.csproj|solutionrelative:funewsmanagement\\views\\category\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D888616A-4500-46FE-ADAA-CCA57849A41C}|FunewsManagement\\FunewsManagement.csproj|c:\\users\\acer\\source\\repos\\assignment1\\funewsmanagement\\views\\category\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D888616A-4500-46FE-ADAA-CCA57849A41C}|FunewsManagement\\FunewsManagement.csproj|solutionrelative:funewsmanagement\\views\\category\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D888616A-4500-46FE-ADAA-CCA57849A41C}|FunewsManagement\\FunewsManagement.csproj|c:\\users\\acer\\source\\repos\\assignment1\\funewsmanagement\\views\\profile\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D888616A-4500-46FE-ADAA-CCA57849A41C}|FunewsManagement\\FunewsManagement.csproj|solutionrelative:funewsmanagement\\views\\profile\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D888616A-4500-46FE-ADAA-CCA57849A41C}|FunewsManagement\\FunewsManagement.csproj|c:\\users\\acer\\source\\repos\\assignment1\\funewsmanagement\\views\\account\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D888616A-4500-46FE-ADAA-CCA57849A41C}|FunewsManagement\\FunewsManagement.csproj|solutionrelative:funewsmanagement\\views\\account\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D888616A-4500-46FE-ADAA-CCA57849A41C}|FunewsManagement\\FunewsManagement.csproj|c:\\users\\acer\\source\\repos\\assignment1\\funewsmanagement\\views\\account\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D888616A-4500-46FE-ADAA-CCA57849A41C}|FunewsManagement\\FunewsManagement.csproj|solutionrelative:funewsmanagement\\views\\account\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D888616A-4500-46FE-ADAA-CCA57849A41C}|FunewsManagement\\FunewsManagement.csproj|c:\\users\\acer\\source\\repos\\assignment1\\funewsmanagement\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{D888616A-4500-46FE-ADAA-CCA57849A41C}|FunewsManagement\\FunewsManagement.csproj|solutionrelative:funewsmanagement\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D888616A-4500-46FE-ADAA-CCA57849A41C}|FunewsManagement\\FunewsManagement.csproj|c:\\users\\acer\\source\\repos\\assignment1\\funewsmanagement\\views\\news\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D888616A-4500-46FE-ADAA-CCA57849A41C}|FunewsManagement\\FunewsManagement.csproj|solutionrelative:funewsmanagement\\views\\news\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D888616A-4500-46FE-ADAA-CCA57849A41C}|FunewsManagement\\FunewsManagement.csproj|c:\\users\\acer\\source\\repos\\assignment1\\funewsmanagement\\views\\news\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D888616A-4500-46FE-ADAA-CCA57849A41C}|FunewsManagement\\FunewsManagement.csproj|solutionrelative:funewsmanagement\\views\\news\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D888616A-4500-46FE-ADAA-CCA57849A41C}|FunewsManagement\\FunewsManagement.csproj|c:\\users\\acer\\source\\repos\\assignment1\\funewsmanagement\\funewsmanagement.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{D888616A-4500-46FE-ADAA-CCA57849A41C}|FunewsManagement\\FunewsManagement.csproj|solutionrelative:funewsmanagement\\funewsmanagement.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43AC3EAC-6E6A-4490-8530-5EB7639ABFAE}|Services\\Services.csproj|c:\\users\\acer\\source\\repos\\assignment1\\services\\systemaccountservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{43AC3EAC-6E6A-4490-8530-5EB7639ABFAE}|Services\\Services.csproj|solutionrelative:services\\systemaccountservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43AC3EAC-6E6A-4490-8530-5EB7639ABFAE}|Services\\Services.csproj|c:\\users\\acer\\source\\repos\\assignment1\\services\\tagservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{43AC3EAC-6E6A-4490-8530-5EB7639ABFAE}|Services\\Services.csproj|solutionrelative:services\\tagservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43AC3EAC-6E6A-4490-8530-5EB7639ABFAE}|Services\\Services.csproj|c:\\users\\acer\\source\\repos\\assignment1\\services\\newsarticleservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{43AC3EAC-6E6A-4490-8530-5EB7639ABFAE}|Services\\Services.csproj|solutionrelative:services\\newsarticleservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43AC3EAC-6E6A-4490-8530-5EB7639ABFAE}|Services\\Services.csproj|c:\\users\\acer\\source\\repos\\assignment1\\services\\categoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{43AC3EAC-6E6A-4490-8530-5EB7639ABFAE}|Services\\Services.csproj|solutionrelative:services\\categoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43AC3EAC-6E6A-4490-8530-5EB7639ABFAE}|Services\\Services.csproj|c:\\users\\acer\\source\\repos\\assignment1\\services\\services.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{43AC3EAC-6E6A-4490-8530-5EB7639ABFAE}|Services\\Services.csproj|solutionrelative:services\\services.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB416787-0FB5-4018-9EF8-8DF5C8B4F71A}|Repositories\\Repositories.csproj|c:\\users\\acer\\source\\repos\\assignment1\\repositories\\systemaccountrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB416787-0FB5-4018-9EF8-8DF5C8B4F71A}|Repositories\\Repositories.csproj|solutionrelative:repositories\\systemaccountrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43AC3EAC-6E6A-4490-8530-5EB7639ABFAE}|Services\\Services.csproj|c:\\users\\acer\\source\\repos\\assignment1\\services\\isystemaccountservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{43AC3EAC-6E6A-4490-8530-5EB7639ABFAE}|Services\\Services.csproj|solutionrelative:services\\isystemaccountservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43AC3EAC-6E6A-4490-8530-5EB7639ABFAE}|Services\\Services.csproj|c:\\users\\acer\\source\\repos\\assignment1\\services\\itagservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{43AC3EAC-6E6A-4490-8530-5EB7639ABFAE}|Services\\Services.csproj|solutionrelative:services\\itagservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43AC3EAC-6E6A-4490-8530-5EB7639ABFAE}|Services\\Services.csproj|c:\\users\\acer\\source\\repos\\assignment1\\services\\inewsarticleservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{43AC3EAC-6E6A-4490-8530-5EB7639ABFAE}|Services\\Services.csproj|solutionrelative:services\\inewsarticleservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43AC3EAC-6E6A-4490-8530-5EB7639ABFAE}|Services\\Services.csproj|c:\\users\\acer\\source\\repos\\assignment1\\services\\icategoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{43AC3EAC-6E6A-4490-8530-5EB7639ABFAE}|Services\\Services.csproj|solutionrelative:services\\icategoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB416787-0FB5-4018-9EF8-8DF5C8B4F71A}|Repositories\\Repositories.csproj|c:\\users\\acer\\source\\repos\\assignment1\\repositories\\isystemaccountrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB416787-0FB5-4018-9EF8-8DF5C8B4F71A}|Repositories\\Repositories.csproj|solutionrelative:repositories\\isystemaccountrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB416787-0FB5-4018-9EF8-8DF5C8B4F71A}|Repositories\\Repositories.csproj|c:\\users\\acer\\source\\repos\\assignment1\\repositories\\categoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB416787-0FB5-4018-9EF8-8DF5C8B4F71A}|Repositories\\Repositories.csproj|solutionrelative:repositories\\categoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB416787-0FB5-4018-9EF8-8DF5C8B4F71A}|Repositories\\Repositories.csproj|c:\\users\\acer\\source\\repos\\assignment1\\repositories\\icategoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB416787-0FB5-4018-9EF8-8DF5C8B4F71A}|Repositories\\Repositories.csproj|solutionrelative:repositories\\icategoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4240FD89-F46B-4766-9922-1B017406DD94}|BusinessObjects\\BusinessObjects.csproj|c:\\users\\acer\\source\\repos\\assignment1\\businessobjects\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4240FD89-F46B-4766-9922-1B017406DD94}|BusinessObjects\\BusinessObjects.csproj|solutionrelative:businessobjects\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB416787-0FB5-4018-9EF8-8DF5C8B4F71A}|Repositories\\Repositories.csproj|c:\\users\\acer\\source\\repos\\assignment1\\repositories\\tagrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB416787-0FB5-4018-9EF8-8DF5C8B4F71A}|Repositories\\Repositories.csproj|solutionrelative:repositories\\tagrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB416787-0FB5-4018-9EF8-8DF5C8B4F71A}|Repositories\\Repositories.csproj|c:\\users\\acer\\source\\repos\\assignment1\\repositories\\itagrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB416787-0FB5-4018-9EF8-8DF5C8B4F71A}|Repositories\\Repositories.csproj|solutionrelative:repositories\\itagrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB416787-0FB5-4018-9EF8-8DF5C8B4F71A}|Repositories\\Repositories.csproj|c:\\users\\acer\\source\\repos\\assignment1\\repositories\\newsarticlerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB416787-0FB5-4018-9EF8-8DF5C8B4F71A}|Repositories\\Repositories.csproj|solutionrelative:repositories\\newsarticlerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB416787-0FB5-4018-9EF8-8DF5C8B4F71A}|Repositories\\Repositories.csproj|c:\\users\\acer\\source\\repos\\assignment1\\repositories\\inewsarticlerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB416787-0FB5-4018-9EF8-8DF5C8B4F71A}|Repositories\\Repositories.csproj|solutionrelative:repositories\\inewsarticlerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D888616A-4500-46FE-ADAA-CCA57849A41C}|FunewsManagement\\FunewsManagement.csproj|c:\\users\\acer\\source\\repos\\assignment1\\funewsmanagement\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D888616A-4500-46FE-ADAA-CCA57849A41C}|FunewsManagement\\FunewsManagement.csproj|solutionrelative:funewsmanagement\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A66484EC-3B88-4325-877C-415BDB8AE731}|DataAccessLayer\\DataAccessLayer.csproj|c:\\users\\acer\\source\\repos\\assignment1\\dataaccesslayer\\tagdao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A66484EC-3B88-4325-877C-415BDB8AE731}|DataAccessLayer\\DataAccessLayer.csproj|solutionrelative:dataaccesslayer\\tagdao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4240FD89-F46B-4766-9922-1B017406DD94}|BusinessObjects\\BusinessObjects.csproj|c:\\users\\acer\\source\\repos\\assignment1\\businessobjects\\models\\newsarticle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4240FD89-F46B-4766-9922-1B017406DD94}|BusinessObjects\\BusinessObjects.csproj|solutionrelative:businessobjects\\models\\newsarticle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4240FD89-F46B-4766-9922-1B017406DD94}|BusinessObjects\\BusinessObjects.csproj|c:\\users\\acer\\source\\repos\\assignment1\\businessobjects\\businessobjects.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{4240FD89-F46B-4766-9922-1B017406DD94}|BusinessObjects\\BusinessObjects.csproj|solutionrelative:businessobjects\\businessobjects.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4240FD89-F46B-4766-9922-1B017406DD94}|BusinessObjects\\BusinessObjects.csproj|c:\\users\\acer\\source\\repos\\assignment1\\businessobjects\\models\\tag.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4240FD89-F46B-4766-9922-1B017406DD94}|BusinessObjects\\BusinessObjects.csproj|solutionrelative:businessobjects\\models\\tag.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4240FD89-F46B-4766-9922-1B017406DD94}|BusinessObjects\\BusinessObjects.csproj|c:\\users\\acer\\source\\repos\\assignment1\\businessobjects\\models\\funewsmanagementcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4240FD89-F46B-4766-9922-1B017406DD94}|BusinessObjects\\BusinessObjects.csproj|solutionrelative:businessobjects\\models\\funewsmanagementcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4240FD89-F46B-4766-9922-1B017406DD94}|BusinessObjects\\BusinessObjects.csproj|c:\\users\\acer\\source\\repos\\assignment1\\businessobjects\\models\\systemaccount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4240FD89-F46B-4766-9922-1B017406DD94}|BusinessObjects\\BusinessObjects.csproj|solutionrelative:businessobjects\\models\\systemaccount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 9,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\ACER\\source\\repos\\Assignment1\\FunewsManagement\\Views\\Account\\Index.cshtml",
+              "RelativeDocumentMoniker": "FunewsManagement\\Views\\Account\\Index.cshtml",
+              "ToolTip": "C:\\Users\\ACER\\source\\repos\\Assignment1\\FunewsManagement\\Views\\Account\\Index.cshtml",
+              "RelativeToolTip": "FunewsManagement\\Views\\Account\\Index.cshtml",
+              "ViewState": "AgIAAPkAAAAAAAAAAAAAABQAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-15T15:47:04.149Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\ACER\\source\\repos\\Assignment1\\FunewsManagement\\Views\\Login\\Login.cshtml",
+              "RelativeDocumentMoniker": "FunewsManagement\\Views\\Login\\Login.cshtml",
+              "ToolTip": "C:\\Users\\ACER\\source\\repos\\Assignment1\\FunewsManagement\\Views\\Login\\Login.cshtml",
+              "RelativeToolTip": "FunewsManagement\\Views\\Login\\Login.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAABrAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-15T15:20:16.152Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\ACER\\source\\repos\\Assignment1\\FunewsManagement\\Views\\Category\\Details.cshtml",
+              "RelativeDocumentMoniker": "FunewsManagement\\Views\\Category\\Details.cshtml",
+              "ToolTip": "C:\\Users\\ACER\\source\\repos\\Assignment1\\FunewsManagement\\Views\\Category\\Details.cshtml",
+              "RelativeToolTip": "FunewsManagement\\Views\\Category\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-15T15:50:06.793Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ProfileController.cs",
+              "DocumentMoniker": "C:\\Users\\ACER\\source\\repos\\Assignment1\\FunewsManagement\\Controllers\\ProfileController.cs",
+              "RelativeDocumentMoniker": "FunewsManagement\\Controllers\\ProfileController.cs",
+              "ToolTip": "C:\\Users\\ACER\\source\\repos\\Assignment1\\FunewsManagement\\Controllers\\ProfileController.cs",
+              "RelativeToolTip": "FunewsManagement\\Controllers\\ProfileController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-15T15:45:54.139Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "NewsController.cs",
+              "DocumentMoniker": "C:\\Users\\ACER\\source\\repos\\Assignment1\\FunewsManagement\\Controllers\\NewsController.cs",
+              "RelativeDocumentMoniker": "FunewsManagement\\Controllers\\NewsController.cs",
+              "ToolTip": "C:\\Users\\ACER\\source\\repos\\Assignment1\\FunewsManagement\\Controllers\\NewsController.cs",
+              "RelativeToolTip": "FunewsManagement\\Controllers\\NewsController.cs",
+              "ViewState": "AgIAANMAAAAAAAAAAAAYwAMBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-15T15:28:42.761Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "HistoryController.cs",
+              "DocumentMoniker": "C:\\Users\\ACER\\source\\repos\\Assignment1\\FunewsManagement\\Controllers\\HistoryController.cs",
+              "RelativeDocumentMoniker": "FunewsManagement\\Controllers\\HistoryController.cs",
+              "ToolTip": "C:\\Users\\ACER\\source\\repos\\Assignment1\\FunewsManagement\\Controllers\\HistoryController.cs",
+              "RelativeToolTip": "FunewsManagement\\Controllers\\HistoryController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-15T15:45:22.504Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\ACER\\source\\repos\\Assignment1\\FunewsManagement\\Views\\History\\Index.cshtml",
+              "RelativeDocumentMoniker": "FunewsManagement\\Views\\History\\Index.cshtml",
+              "ToolTip": "C:\\Users\\ACER\\source\\repos\\Assignment1\\FunewsManagement\\Views\\History\\Index.cshtml",
+              "RelativeToolTip": "FunewsManagement\\Views\\History\\Index.cshtml",
+              "ViewState": "AgIAACcAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-15T15:49:28.741Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\ACER\\source\\repos\\Assignment1\\FunewsManagement\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "FunewsManagement\\Models\\ErrorViewModel.cs",
+              "ToolTip": "C:\\Users\\ACER\\source\\repos\\Assignment1\\FunewsManagement\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "FunewsManagement\\Models\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-11T00:48:02.6Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\ACER\\source\\repos\\Assignment1\\FunewsManagement\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "FunewsManagement\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\ACER\\source\\repos\\Assignment1\\FunewsManagement\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "FunewsManagement\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-11T00:48:13.529Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\ACER\\source\\repos\\Assignment1\\FunewsManagement\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "FunewsManagement\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\ACER\\source\\repos\\Assignment1\\FunewsManagement\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "FunewsManagement\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAFcAAAAAAAAAAAAAAGcAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-11T00:48:15.962Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "LoginController.cs",
+              "DocumentMoniker": "C:\\Users\\ACER\\source\\repos\\Assignment1\\FunewsManagement\\Controllers\\LoginController.cs",
+              "RelativeDocumentMoniker": "FunewsManagement\\Controllers\\LoginController.cs",
+              "ToolTip": "C:\\Users\\ACER\\source\\repos\\Assignment1\\FunewsManagement\\Controllers\\LoginController.cs",
+              "RelativeToolTip": "FunewsManagement\\Controllers\\LoginController.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAAwwAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-15T15:20:58.822Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "C:\\Users\\ACER\\source\\repos\\Assignment1\\FunewsManagement\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "FunewsManagement\\Controllers\\AccountController.cs",
+              "ToolTip": "C:\\Users\\ACER\\source\\repos\\Assignment1\\FunewsManagement\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "FunewsManagement\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-15T15:41:41.048Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\ACER\\source\\repos\\Assignment1\\FunewsManagement\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "FunewsManagement\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\ACER\\source\\repos\\Assignment1\\FunewsManagement\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "FunewsManagement\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-11T00:46:41.759Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\ACER\\source\\repos\\Assignment1\\FunewsManagement\\appsettings.json",
+              "RelativeDocumentMoniker": "FunewsManagement\\appsettings.json",
+              "ToolTip": "C:\\Users\\ACER\\source\\repos\\Assignment1\\FunewsManagement\\appsettings.json",
+              "RelativeToolTip": "FunewsManagement\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-06-11T00:43:17.33Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\ACER\\source\\repos\\Assignment1\\FunewsManagement\\Views\\News\\Index.cshtml",
+              "RelativeDocumentMoniker": "FunewsManagement\\Views\\News\\Index.cshtml",
+              "ToolTip": "C:\\Users\\ACER\\source\\repos\\Assignment1\\FunewsManagement\\Views\\News\\Index.cshtml",
+              "RelativeToolTip": "FunewsManagement\\Views\\News\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-15T15:30:55.013Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\ACER\\source\\repos\\Assignment1\\FunewsManagement\\Views\\Category\\Index.cshtml",
+              "RelativeDocumentMoniker": "FunewsManagement\\Views\\Category\\Index.cshtml",
+              "ToolTip": "C:\\Users\\ACER\\source\\repos\\Assignment1\\FunewsManagement\\Views\\Category\\Index.cshtml",
+              "RelativeToolTip": "FunewsManagement\\Views\\Category\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-15T15:50:13.944Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "CategoryController.cs",
+              "DocumentMoniker": "C:\\Users\\ACER\\source\\repos\\Assignment1\\FunewsManagement\\Controllers\\CategoryController.cs",
+              "RelativeDocumentMoniker": "FunewsManagement\\Controllers\\CategoryController.cs",
+              "ToolTip": "C:\\Users\\ACER\\source\\repos\\Assignment1\\FunewsManagement\\Controllers\\CategoryController.cs",
+              "RelativeToolTip": "FunewsManagement\\Controllers\\CategoryController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-15T15:44:44.629Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "NewsArticleDAO.cs",
+              "DocumentMoniker": "C:\\Users\\ACER\\source\\repos\\Assignment1\\DataAccessLayer\\NewsArticleDAO.cs",
+              "RelativeDocumentMoniker": "DataAccessLayer\\NewsArticleDAO.cs",
+              "ToolTip": "C:\\Users\\ACER\\source\\repos\\Assignment1\\DataAccessLayer\\NewsArticleDAO.cs",
+              "RelativeToolTip": "DataAccessLayer\\NewsArticleDAO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFkAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-10T16:05:17.791Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "SystemAccountDAO.cs",
+              "DocumentMoniker": "C:\\Users\\ACER\\source\\repos\\Assignment1\\DataAccessLayer\\SystemAccountDAO.cs",
+              "RelativeDocumentMoniker": "DataAccessLayer\\SystemAccountDAO.cs",
+              "ToolTip": "C:\\Users\\ACER\\source\\repos\\Assignment1\\DataAccessLayer\\SystemAccountDAO.cs",
+              "RelativeToolTip": "DataAccessLayer\\SystemAccountDAO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAHYAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-10T15:21:14.232Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "CategoryDAO.cs",
+              "DocumentMoniker": "C:\\Users\\ACER\\source\\repos\\Assignment1\\DataAccessLayer\\CategoryDAO.cs",
+              "RelativeDocumentMoniker": "DataAccessLayer\\CategoryDAO.cs",
+              "ToolTip": "C:\\Users\\ACER\\source\\repos\\Assignment1\\DataAccessLayer\\CategoryDAO.cs",
+              "RelativeToolTip": "DataAccessLayer\\CategoryDAO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAE4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-10T15:33:39.737Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\ACER\\source\\repos\\Assignment1\\FunewsManagement\\Views\\Account\\Create.cshtml",
+              "RelativeDocumentMoniker": "FunewsManagement\\Views\\Account\\Create.cshtml",
+              "ToolTip": "C:\\Users\\ACER\\source\\repos\\Assignment1\\FunewsManagement\\Views\\Account\\Create.cshtml",
+              "RelativeToolTip": "FunewsManagement\\Views\\Account\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-15T15:46:31.882Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\ACER\\source\\repos\\Assignment1\\FunewsManagement\\Program.cs",
+              "RelativeDocumentMoniker": "FunewsManagement\\Program.cs",
+              "ToolTip": "C:\\Users\\ACER\\source\\repos\\Assignment1\\FunewsManagement\\Program.cs",
+              "RelativeToolTip": "FunewsManagement\\Program.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAAAD0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-11T00:44:29.007Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\ACER\\source\\repos\\Assignment1\\FunewsManagement\\Views\\News\\Details.cshtml",
+              "RelativeDocumentMoniker": "FunewsManagement\\Views\\News\\Details.cshtml",
+              "ToolTip": "C:\\Users\\ACER\\source\\repos\\Assignment1\\FunewsManagement\\Views\\News\\Details.cshtml",
+              "RelativeToolTip": "FunewsManagement\\Views\\News\\Details.cshtml",
+              "ViewState": "AgIAAEgAAAAAAAAAAAAAABgAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-15T15:30:43.397Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\ACER\\source\\repos\\Assignment1\\FunewsManagement\\Views\\Category\\Edit.cshtml",
+              "RelativeDocumentMoniker": "FunewsManagement\\Views\\Category\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\ACER\\source\\repos\\Assignment1\\FunewsManagement\\Views\\Category\\Edit.cshtml",
+              "RelativeToolTip": "FunewsManagement\\Views\\Category\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-15T15:50:11.057Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Error.cshtml",
+              "DocumentMoniker": "C:\\Users\\ACER\\source\\repos\\Assignment1\\FunewsManagement\\Views\\Shared\\Error.cshtml",
+              "RelativeDocumentMoniker": "FunewsManagement\\Views\\Shared\\Error.cshtml",
+              "ToolTip": "C:\\Users\\ACER\\source\\repos\\Assignment1\\FunewsManagement\\Views\\Shared\\Error.cshtml",
+              "RelativeToolTip": "FunewsManagement\\Views\\Shared\\Error.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-15T15:52:26.977Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\ACER\\source\\repos\\Assignment1\\FunewsManagement\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "FunewsManagement\\appsettings.Development.json",
+              "ToolTip": "C:\\Users\\ACER\\source\\repos\\Assignment1\\FunewsManagement\\appsettings.Development.json",
+              "RelativeToolTip": "FunewsManagement\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-06-15T16:03:34.046Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\ACER\\source\\repos\\Assignment1\\FunewsManagement\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "FunewsManagement\\Views\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\ACER\\source\\repos\\Assignment1\\FunewsManagement\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "FunewsManagement\\Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-15T16:03:36.265Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\ACER\\source\\repos\\Assignment1\\FunewsManagement\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "FunewsManagement\\Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\ACER\\source\\repos\\Assignment1\\FunewsManagement\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "FunewsManagement\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-15T16:03:37.198Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\ACER\\source\\repos\\Assignment1\\FunewsManagement\\Views\\Category\\Create.cshtml",
+              "RelativeDocumentMoniker": "FunewsManagement\\Views\\Category\\Create.cshtml",
+              "ToolTip": "C:\\Users\\ACER\\source\\repos\\Assignment1\\FunewsManagement\\Views\\Category\\Create.cshtml",
+              "RelativeToolTip": "FunewsManagement\\Views\\Category\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-15T15:49:53.926Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\ACER\\source\\repos\\Assignment1\\FunewsManagement\\Views\\Profile\\Edit.cshtml",
+              "RelativeDocumentMoniker": "FunewsManagement\\Views\\Profile\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\ACER\\source\\repos\\Assignment1\\FunewsManagement\\Views\\Profile\\Edit.cshtml",
+              "RelativeToolTip": "FunewsManagement\\Views\\Profile\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-15T15:48:19.851Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\ACER\\source\\repos\\Assignment1\\FunewsManagement\\Views\\Account\\Edit.cshtml",
+              "RelativeDocumentMoniker": "FunewsManagement\\Views\\Account\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\ACER\\source\\repos\\Assignment1\\FunewsManagement\\Views\\Account\\Edit.cshtml",
+              "RelativeToolTip": "FunewsManagement\\Views\\Account\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-15T15:46:59.095Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\ACER\\source\\repos\\Assignment1\\FunewsManagement\\Views\\Account\\Details.cshtml",
+              "RelativeDocumentMoniker": "FunewsManagement\\Views\\Account\\Details.cshtml",
+              "ToolTip": "C:\\Users\\ACER\\source\\repos\\Assignment1\\FunewsManagement\\Views\\Account\\Details.cshtml",
+              "RelativeToolTip": "FunewsManagement\\Views\\Account\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-15T15:46:52.745Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "site.css",
+              "DocumentMoniker": "C:\\Users\\ACER\\source\\repos\\Assignment1\\FunewsManagement\\wwwroot\\css\\site.css",
+              "RelativeDocumentMoniker": "FunewsManagement\\wwwroot\\css\\site.css",
+              "ToolTip": "C:\\Users\\ACER\\source\\repos\\Assignment1\\FunewsManagement\\wwwroot\\css\\site.css",
+              "RelativeToolTip": "FunewsManagement\\wwwroot\\css\\site.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-06-15T15:38:04.217Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\ACER\\source\\repos\\Assignment1\\FunewsManagement\\Views\\News\\Edit.cshtml",
+              "RelativeDocumentMoniker": "FunewsManagement\\Views\\News\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\ACER\\source\\repos\\Assignment1\\FunewsManagement\\Views\\News\\Edit.cshtml",
+              "RelativeToolTip": "FunewsManagement\\Views\\News\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-15T15:30:49.278Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\ACER\\source\\repos\\Assignment1\\FunewsManagement\\Views\\News\\Create.cshtml",
+              "RelativeDocumentMoniker": "FunewsManagement\\Views\\News\\Create.cshtml",
+              "ToolTip": "C:\\Users\\ACER\\source\\repos\\Assignment1\\FunewsManagement\\Views\\News\\Create.cshtml",
+              "RelativeToolTip": "FunewsManagement\\Views\\News\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-15T15:28:14.861Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "FunewsManagement.csproj",
+              "DocumentMoniker": "C:\\Users\\ACER\\source\\repos\\Assignment1\\FunewsManagement\\FunewsManagement.csproj",
+              "RelativeDocumentMoniker": "FunewsManagement\\FunewsManagement.csproj",
+              "ToolTip": "C:\\Users\\ACER\\source\\repos\\Assignment1\\FunewsManagement\\FunewsManagement.csproj",
+              "RelativeToolTip": "FunewsManagement\\FunewsManagement.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-06-15T15:21:35.189Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "SystemAccountService.cs",
+              "DocumentMoniker": "C:\\Users\\ACER\\source\\repos\\Assignment1\\Services\\SystemAccountService.cs",
+              "RelativeDocumentMoniker": "Services\\SystemAccountService.cs",
+              "ToolTip": "C:\\Users\\ACER\\source\\repos\\Assignment1\\Services\\SystemAccountService.cs",
+              "RelativeToolTip": "Services\\SystemAccountService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-15T15:09:45.126Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "TagService.cs",
+              "DocumentMoniker": "C:\\Users\\ACER\\source\\repos\\Assignment1\\Services\\TagService.cs",
+              "RelativeDocumentMoniker": "Services\\TagService.cs",
+              "ToolTip": "C:\\Users\\ACER\\source\\repos\\Assignment1\\Services\\TagService.cs",
+              "RelativeToolTip": "Services\\TagService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-15T15:05:47.548Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "NewsArticleService.cs",
+              "DocumentMoniker": "C:\\Users\\ACER\\source\\repos\\Assignment1\\Services\\NewsArticleService.cs",
+              "RelativeDocumentMoniker": "Services\\NewsArticleService.cs",
+              "ToolTip": "C:\\Users\\ACER\\source\\repos\\Assignment1\\Services\\NewsArticleService.cs",
+              "RelativeToolTip": "Services\\NewsArticleService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-15T15:04:58.38Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "CategoryService.cs",
+              "DocumentMoniker": "C:\\Users\\ACER\\source\\repos\\Assignment1\\Services\\CategoryService.cs",
+              "RelativeDocumentMoniker": "Services\\CategoryService.cs",
+              "ToolTip": "C:\\Users\\ACER\\source\\repos\\Assignment1\\Services\\CategoryService.cs",
+              "RelativeToolTip": "Services\\CategoryService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-15T15:03:43.72Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "Services.csproj",
+              "DocumentMoniker": "C:\\Users\\ACER\\source\\repos\\Assignment1\\Services\\Services.csproj",
+              "RelativeDocumentMoniker": "Services\\Services.csproj",
+              "ToolTip": "C:\\Users\\ACER\\source\\repos\\Assignment1\\Services\\Services.csproj",
+              "RelativeToolTip": "Services\\Services.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-06-15T15:14:31.786Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "ISystemAccountService.cs",
+              "DocumentMoniker": "C:\\Users\\ACER\\source\\repos\\Assignment1\\Services\\ISystemAccountService.cs",
+              "RelativeDocumentMoniker": "Services\\ISystemAccountService.cs",
+              "ToolTip": "C:\\Users\\ACER\\source\\repos\\Assignment1\\Services\\ISystemAccountService.cs",
+              "RelativeToolTip": "Services\\ISystemAccountService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-15T15:10:08.86Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "SystemAccountRepository.cs",
+              "DocumentMoniker": "C:\\Users\\ACER\\source\\repos\\Assignment1\\Repositories\\SystemAccountRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\SystemAccountRepository.cs",
+              "ToolTip": "C:\\Users\\ACER\\source\\repos\\Assignment1\\Repositories\\SystemAccountRepository.cs",
+              "RelativeToolTip": "Repositories\\SystemAccountRepository.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAYwBYAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-15T11:56:49.691Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "ITagService.cs",
+              "DocumentMoniker": "C:\\Users\\ACER\\source\\repos\\Assignment1\\Services\\ITagService.cs",
+              "RelativeDocumentMoniker": "Services\\ITagService.cs",
+              "ToolTip": "C:\\Users\\ACER\\source\\repos\\Assignment1\\Services\\ITagService.cs",
+              "RelativeToolTip": "Services\\ITagService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-15T15:07:45.001Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "INewsArticleService.cs",
+              "DocumentMoniker": "C:\\Users\\ACER\\source\\repos\\Assignment1\\Services\\INewsArticleService.cs",
+              "RelativeDocumentMoniker": "Services\\INewsArticleService.cs",
+              "ToolTip": "C:\\Users\\ACER\\source\\repos\\Assignment1\\Services\\INewsArticleService.cs",
+              "RelativeToolTip": "Services\\INewsArticleService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-15T15:05:23.218Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "ICategoryService.cs",
+              "DocumentMoniker": "C:\\Users\\ACER\\source\\repos\\Assignment1\\Services\\ICategoryService.cs",
+              "RelativeDocumentMoniker": "Services\\ICategoryService.cs",
+              "ToolTip": "C:\\Users\\ACER\\source\\repos\\Assignment1\\Services\\ICategoryService.cs",
+              "RelativeToolTip": "Services\\ICategoryService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-15T15:04:18.524Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "ISystemAccountRepository.cs",
+              "DocumentMoniker": "C:\\Users\\ACER\\source\\repos\\Assignment1\\Repositories\\ISystemAccountRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\ISystemAccountRepository.cs",
+              "ToolTip": "C:\\Users\\ACER\\source\\repos\\Assignment1\\Repositories\\ISystemAccountRepository.cs",
+              "RelativeToolTip": "Repositories\\ISystemAccountRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-15T11:57:22.573Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "TagRepository.cs",
+              "DocumentMoniker": "C:\\Users\\ACER\\source\\repos\\Assignment1\\Repositories\\TagRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\TagRepository.cs",
+              "ToolTip": "C:\\Users\\ACER\\source\\repos\\Assignment1\\Repositories\\TagRepository.cs",
+              "RelativeToolTip": "Repositories\\TagRepository.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAgwBEAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-15T11:55:36.882Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "CategoryRepository.cs",
+              "DocumentMoniker": "C:\\Users\\ACER\\source\\repos\\Assignment1\\Repositories\\CategoryRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\CategoryRepository.cs",
+              "ToolTip": "C:\\Users\\ACER\\source\\repos\\Assignment1\\Repositories\\CategoryRepository.cs",
+              "RelativeToolTip": "Repositories\\CategoryRepository.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAwwBYAAABQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-10T16:07:13.787Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "Category.cs",
+              "DocumentMoniker": "C:\\Users\\ACER\\source\\repos\\Assignment1\\BusinessObjects\\Models\\Category.cs",
+              "RelativeDocumentMoniker": "BusinessObjects\\Models\\Category.cs",
+              "ToolTip": "C:\\Users\\ACER\\source\\repos\\Assignment1\\BusinessObjects\\Models\\Category.cs",
+              "RelativeToolTip": "BusinessObjects\\Models\\Category.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-10T15:17:23.414Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "ICategoryRepository.cs",
+              "DocumentMoniker": "C:\\Users\\ACER\\source\\repos\\Assignment1\\Repositories\\ICategoryRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\ICategoryRepository.cs",
+              "ToolTip": "C:\\Users\\ACER\\source\\repos\\Assignment1\\Repositories\\ICategoryRepository.cs",
+              "RelativeToolTip": "Repositories\\ICategoryRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-10T16:44:54.354Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "ITagRepository.cs",
+              "DocumentMoniker": "C:\\Users\\ACER\\source\\repos\\Assignment1\\Repositories\\ITagRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\ITagRepository.cs",
+              "ToolTip": "C:\\Users\\ACER\\source\\repos\\Assignment1\\Repositories\\ITagRepository.cs",
+              "RelativeToolTip": "Repositories\\ITagRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-15T11:56:02.362Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "NewsArticleRepository.cs",
+              "DocumentMoniker": "C:\\Users\\ACER\\source\\repos\\Assignment1\\Repositories\\NewsArticleRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\NewsArticleRepository.cs",
+              "ToolTip": "C:\\Users\\ACER\\source\\repos\\Assignment1\\Repositories\\NewsArticleRepository.cs",
+              "RelativeToolTip": "Repositories\\NewsArticleRepository.cs",
+              "ViewState": "AgIAADAAAAAAAAAAAAAAABEAAABcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-11T00:34:01.775Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "INewsArticleRepository.cs",
+              "DocumentMoniker": "C:\\Users\\ACER\\source\\repos\\Assignment1\\Repositories\\INewsArticleRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\INewsArticleRepository.cs",
+              "ToolTip": "C:\\Users\\ACER\\source\\repos\\Assignment1\\Repositories\\INewsArticleRepository.cs",
+              "RelativeToolTip": "Repositories\\INewsArticleRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-10T16:49:01.089Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "Privacy.cshtml",
+              "DocumentMoniker": "C:\\Users\\ACER\\source\\repos\\Assignment1\\FunewsManagement\\Views\\Home\\Privacy.cshtml",
+              "RelativeDocumentMoniker": "FunewsManagement\\Views\\Home\\Privacy.cshtml",
+              "ToolTip": "C:\\Users\\ACER\\source\\repos\\Assignment1\\FunewsManagement\\Views\\Home\\Privacy.cshtml",
+              "RelativeToolTip": "FunewsManagement\\Views\\Home\\Privacy.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-11T00:48:14.837Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "BusinessObjects.csproj",
+              "DocumentMoniker": "C:\\Users\\ACER\\source\\repos\\Assignment1\\BusinessObjects\\BusinessObjects.csproj",
+              "RelativeDocumentMoniker": "BusinessObjects\\BusinessObjects.csproj",
+              "ToolTip": "C:\\Users\\ACER\\source\\repos\\Assignment1\\BusinessObjects\\BusinessObjects.csproj",
+              "RelativeToolTip": "BusinessObjects\\BusinessObjects.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-06-10T16:06:59.461Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "TagDAO.cs",
+              "DocumentMoniker": "C:\\Users\\ACER\\source\\repos\\Assignment1\\DataAccessLayer\\TagDAO.cs",
+              "RelativeDocumentMoniker": "DataAccessLayer\\TagDAO.cs",
+              "ToolTip": "C:\\Users\\ACER\\source\\repos\\Assignment1\\DataAccessLayer\\TagDAO.cs",
+              "RelativeToolTip": "DataAccessLayer\\TagDAO.cs",
+              "ViewState": "AgIAADwAAAAAAAAAAADwv0kAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-10T16:04:51.355Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "Tag.cs",
+              "DocumentMoniker": "C:\\Users\\ACER\\source\\repos\\Assignment1\\BusinessObjects\\Models\\Tag.cs",
+              "RelativeDocumentMoniker": "BusinessObjects\\Models\\Tag.cs",
+              "ToolTip": "C:\\Users\\ACER\\source\\repos\\Assignment1\\BusinessObjects\\Models\\Tag.cs",
+              "RelativeToolTip": "BusinessObjects\\Models\\Tag.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-10T15:54:37.312Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "FunewsManagementContext.cs",
+              "DocumentMoniker": "C:\\Users\\ACER\\source\\repos\\Assignment1\\BusinessObjects\\Models\\FunewsManagementContext.cs",
+              "RelativeDocumentMoniker": "BusinessObjects\\Models\\FunewsManagementContext.cs",
+              "ToolTip": "C:\\Users\\ACER\\source\\repos\\Assignment1\\BusinessObjects\\Models\\FunewsManagementContext.cs",
+              "RelativeToolTip": "BusinessObjects\\Models\\FunewsManagementContext.cs",
+              "ViewState": "AgIAAG4AAAAAAAAAAAAAwBYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-10T15:18:19.807Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "NewsArticle.cs",
+              "DocumentMoniker": "C:\\Users\\ACER\\source\\repos\\Assignment1\\BusinessObjects\\Models\\NewsArticle.cs",
+              "RelativeDocumentMoniker": "BusinessObjects\\Models\\NewsArticle.cs",
+              "ToolTip": "C:\\Users\\ACER\\source\\repos\\Assignment1\\BusinessObjects\\Models\\NewsArticle.cs",
+              "RelativeToolTip": "BusinessObjects\\Models\\NewsArticle.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-10T15:17:27.863Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "SystemAccount.cs",
+              "DocumentMoniker": "C:\\Users\\ACER\\source\\repos\\Assignment1\\BusinessObjects\\Models\\SystemAccount.cs",
+              "RelativeDocumentMoniker": "BusinessObjects\\Models\\SystemAccount.cs",
+              "ToolTip": "C:\\Users\\ACER\\source\\repos\\Assignment1\\BusinessObjects\\Models\\SystemAccount.cs",
+              "RelativeToolTip": "BusinessObjects\\Models\\SystemAccount.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-10T15:18:12.998Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
